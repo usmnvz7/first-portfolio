@@ -1,0 +1,144 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 75px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 10%;
+
+  background: rgba(11, 15, 25, 0.01);
+  backdrop-filter: blur(16px);
+
+  border-bottom: 1px solid var(--card-border);
+
+  z-index: 1000;
+}
+
+/* LOGO */
+.logo a {
+  .logo a {
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-decoration: none;
+
+  color: var(--accent);
+}
+}
+
+/* DESKTOP NAV */
+.nav__desktop {
+  display: flex;
+  gap: 2rem;
+
+  a {
+    color: var(--text-primary);
+    text-decoration: none;
+    font-weight: 600;
+
+    opacity: 0.8;
+    transition: 0.2s;
+
+    &:hover {
+      opacity: 1;
+      color: var(--accent);
+    }
+  }
+}
+
+/* CONTROLS */
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  button {
+    background: var(--bg-secondary);
+    border: 1px solid var(--card-border);
+
+    color: var(--text-primary);
+
+    padding: 6px 10px;
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+
+    &:hover {
+      transform: translateY(-1px);
+      border-color: var(--accent);
+    }
+  }
+}
+
+/* BACKDROP */
+.backdrop {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(6px);
+
+  z-index: 1000;
+}
+
+/* MOBILE MENU */
+.menu {
+  position: fixed;
+  top: 0;
+  right: -100%;
+
+  width: min(320px, 85%);
+  height: 100vh;
+
+  padding: 100px 24px 40px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  background: rgba(15, 23, 42, 0.95);
+  backdrop-filter: blur(24px);
+
+  border-left: 1px solid rgba(255, 255, 255, 0.08);
+
+  transition: 0.35s ease;
+
+  z-index: 1001;
+
+  a {
+    color: white;
+    text-decoration: none;
+
+    font-size: 1.1rem;
+    font-weight: 700;
+
+    padding: 12px 14px;
+    border-radius: 10px;
+
+    transition: 0.2s;
+
+    &:hover {
+      background: rgba(16, 185, 129, 0.1);
+      color: #10b981;
+      transform: translateX(6px);
+    }
+  }
+}
+
+.menuOpen {
+  right: 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .nav__desktop {
+    display: none;
+  }
+}
